@@ -146,7 +146,7 @@
         "@typescript/native": "npm:typescript@^7.0.2",
         "@vscode/test-electron": "^3.1.0",
         "eslint": "^10.10.0",
-        "glob": "^13.0.6",
+        "glob": "^15.0.0",
         "mocha": "^12.0.0",
         "typescript": "npm:@typescript/typescript6@^6.0.2",
         "typescript-eslint": "^8.69.0"
